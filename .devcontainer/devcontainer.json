@@ -1,28 +1,28 @@
 {
-    "name": "rust-build",
-    "build": {
-        "dockerfile": "Dockerfile",
-        "args": {
-            "USERNAME": "${localEnv:USER}"
-        }
-    },
-    "remoteUser": "${localEnv:USER}",
-    "containerUser": "${localEnv:USER}",
-    "customizations": {
-        "vscode": {
-            "settings": {
-                "terminal.integrated.defaultProfile.linux": "bash"
-            },
-            "extensions": [
-                "eamodio.gitlens",
-                "editorconfig.editorconfig",
-                "fill-labs.dependi",
-                "ms-azuretools.vscode-docker",
-                "rust-lang.rust-analyzer",
-                "seatonjiang.gitmoji-vscode",
-                "tamasfe.even-better-toml",
-                "usernamehw.errorlens"
-            ]
-        }
+  "name": "cpp-build",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "args": {
+      "USERNAME": "${localEnv:USER}"
     }
+  },
+  "remoteUser": "${localEnv:USER}",
+  "containerUser": "${localEnv:USER}",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash"
+      },
+      "extensions": [
+        "eamodio.gitlens",
+        "editorconfig.editorconfig",
+        "fill-labs.dependi",
+        "ms-azuretools.vscode-docker",
+        "rust-lang.rust-analyzer",
+        "seatonjiang.gitmoji-vscode",
+        "tamasfe.even-better-toml",
+        "usernamehw.errorlens"
+      ]
+    }
+  }
 }

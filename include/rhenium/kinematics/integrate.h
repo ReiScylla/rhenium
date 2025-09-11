@@ -9,5 +9,5 @@ struct TrackedState {
   rhenium::kinematics::units::Position acceleration{};
 };
 
-void integrate(TrackedState& state, double timestep);
+void integrate(TrackedState& state, double timeStep);
 } // namespace rhenium::kinematics

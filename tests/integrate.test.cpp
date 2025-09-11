@@ -1,8 +1,10 @@
 #include <gtest/gtest.h>
 #include <rhenium/kinematics/integrate.h>
 
-TEST(IntegrateTests, FunctionExists) {
+// Ensure that the fucntion exists and does now cause execution to fail if all
+// values are defaulted
+TEST(IntegrateTests, DefaultValues) {
   rhenium::kinematics::TrackedState state{};
-  constexpr auto timeStep = 1.0;
+  constexpr double timeStep{};
   rhenium::kinematics::integrate(state, timeStep);
 }

@@ -16,11 +16,10 @@
       "extensions": [
         "eamodio.gitlens",
         "editorconfig.editorconfig",
-        "fill-labs.dependi",
         "ms-azuretools.vscode-docker",
-        "rust-lang.rust-analyzer",
+        "ms-vscode.cmake-tools",
+        "ms-vscode.cpptools",
         "seatonjiang.gitmoji-vscode",
-        "tamasfe.even-better-toml",
         "usernamehw.errorlens"
       ]
     }

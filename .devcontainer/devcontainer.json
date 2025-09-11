@@ -1,13 +1,11 @@
 {
-  "name": "cpp-build",
-  "build": {
-    "dockerfile": "Dockerfile",
-    "args": {
-      "USERNAME": "${localEnv:USER}"
-    }
-  },
-  "remoteUser": "${localEnv:USER}",
-  "containerUser": "${localEnv:USER}",
+  "name": "Clang build",
+  "dockerComposeFile": [
+    "docker-compose.yaml"
+  ],
+  "workspaceFolder": "/workspace",
+  "service": "clang-build",
+  "shutdownAction": "stopCompose",
   "customizations": {
     "vscode": {
       "settings": {

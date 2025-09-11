@@ -1,8 +1,6 @@
-FROM debian:bookworm
+ARG IMAGE_TAG
 
-ARG USERNAME
-
-RUN useradd -ms /bin/bash $USERNAME
+FROM mcr.microsoft.com/vscode/devcontainers/base:${IMAGE_TAG}
 
 RUN apt-get update -y && \
   apt-get install -y \
@@ -18,8 +16,8 @@ RUN apt-get update -y && \
   zip
 
 # vcpkg
-USER $USERNAME
-WORKDIR /home/$USERNAME
+USER vscode
+WORKDIR /home/vscode
 RUN git clone https://github.com/microsoft/vcpkg.git && \
   cd vcpkg && \
   ./bootstrap-vcpkg.sh && \

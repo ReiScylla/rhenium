@@ -1,8 +1,9 @@
 cmake_minimum_required(VERSION 3.25)
 
-project(rhenium)
-
-include(CPack)
+project(rhenium
+  DESCRIPTION "Helper function for computer physics simulations"
+  VERSION 0.0.1
+)
 
 enable_testing()
 

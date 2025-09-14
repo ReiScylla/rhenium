@@ -6,11 +6,11 @@ RUN apt-get update -y && \
   apt-get install -y \
   clang \
   clangd \
-  cmake \
   curl \
   git \
   mono-complete \
   ninja-build \
+  pipx \
   tar \
   unzip \
   zip
@@ -22,3 +22,5 @@ RUN git clone https://github.com/microsoft/vcpkg.git && \
   cd vcpkg && \
   ./bootstrap-vcpkg.sh && \
   ./vcpkg fetch nuget
+
+RUN pipx install cmake

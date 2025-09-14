@@ -10,7 +10,6 @@ PRIVATE
 
 target_link_libraries(rhenium-tests
 PRIVATE
-  rhenium::common
   rhenium::kinematics
   GTest::gtest_main
 )

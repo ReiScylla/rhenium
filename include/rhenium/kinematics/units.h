@@ -1,11 +1,10 @@
 #pragma once
 
-#include <Eigen/Dense>
 #include <array>
 
 namespace rhenium::kinematics::units {
 
-using Position = Eigen::Vector2d;
-using Acceleration = Eigen::Vector2d;
+using Position = std::array<double, 2>;
+using Acceleration = std::array<double, 2>;
 
 } // namespace rhenium::kinematics::units

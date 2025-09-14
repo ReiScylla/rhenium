@@ -4,8 +4,8 @@
 
 namespace rhenium::kinematics {
 struct TrackedState {
-  rhenium::kinematics::units::Position currentPosition{};
   rhenium::kinematics::units::Position previousPosition{};
+  rhenium::kinematics::units::Position currentPosition{};
   rhenium::kinematics::units::Position acceleration{};
 };
 

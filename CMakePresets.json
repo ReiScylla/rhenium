@@ -14,7 +14,8 @@
       "generator": "Ninja",
       "binaryDir": "${sourceDir}/build/${presetName}",
       "cacheVariables": {
-        "CMAKE_CXX_STANDARD": "23"
+        "CMAKE_CXX_STANDARD": "23",
+        "CMAKE_INSTALL_PREFIX": "install"
       },
       "environment": {
         "VCPKG_BINARY_SOURCES": "clear;nuget,gitlab-nuget,readwrite"

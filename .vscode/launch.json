@@ -1,0 +1,12 @@
+{
+  "configurations": [
+    {
+      "name": "Launch (Debug)",
+      "request": "launch",
+      "type": "lldb-dap",
+      "program": "${command:cmake.launchTargetPath}",
+      "args": [],
+      "env": {},
+    }
+  ]
+}

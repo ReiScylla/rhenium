@@ -7,7 +7,7 @@ services:
         IMAGE_TAG: bookworm
     volumes:
       - ..:/workspace:cached
-
       # Forward ssh keys. Git commands through ssh will be unavailable otherwise.
       - ~/.ssh:/home/vscode/.ssh
+    privileged: true
     command: sleep infinity

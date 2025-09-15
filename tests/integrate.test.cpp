@@ -6,5 +6,23 @@
 TEST(IntegrateTests, DefaultValues) {
   rhenium::kinematics::TrackedState state{};
   constexpr double timeStep{};
-  rhenium::kinematics::integrate(state, timeStep);
+  EXPECT_NO_FATAL_FAILURE(rhenium::kinematics::integrate(state, timeStep));
 }
+
+TEST(IntegrateTests, ModifyVelocity) {
+
+  using rhenium::kinematics::integrate;
+  using rhenium::kinematics::TrackedState;
+
+  TrackedState state{.previousPosition{0.0, 0.0},
+                     .currentPosition{0.0, 1.0},
+                     .acceleration{0.0, 0.0}};
+  constexpr auto timeStep = 1.0;
+
+  integrate(state, timeStep);
+
+  constexpr std::array<double, 2> expectedPosition{0.0, 2.0};
+  EXPECT_EQ(state.currentPosition, expectedPosition);
+}
+
+TEST(IntegrateTests, ModifyAcceleration) {}

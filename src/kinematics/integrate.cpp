@@ -1,4 +1,4 @@
-#include <Eigen/Core>
+#include <armadillo>
 #include <rhenium/kinematics/integrate.h>
 
 ///
@@ -9,17 +9,22 @@ void rhenium::kinematics::integrate(TrackedState& state, double timeStep) {
   // Calculations used found at
   // https://en.wikipedia.org/wiki/Verlet_integration.
 
-  using Eigen::Map;
-  using Eigen::Vector2d;
   using rhenium::kinematics::TrackedState;
+  using Vector2d = arma::vec;
 
-  const auto currentPosition = Map<Vector2d>(state.currentPosition.data());
-  const auto previousPosition = Map<Vector2d>(state.previousPosition.data());
-  const auto acceleration = Map<Vector2d>(state.acceleration.data());
+  // Avoid allocating memory and directly access the data under the hood.
+  constexpr auto allocateData = false;
 
-  const auto newPosition = 2.0 * currentPosition - previousPosition * timeStep +
-                           0.5 * acceleration * timeStep * timeStep;
+  auto currentPosition =
+      Vector2d(state.currentPosition.data(), 2, allocateData);
+  auto previousPosition =
+      Vector2d(state.previousPosition.data(), 2, allocateData);
+  const auto acceleration =
+      Vector2d(state.acceleration.data(), 2, allocateData);
 
-  state.previousPosition = state.currentPosition;
-  state.currentPosition = std::array<double, 2>{newPosition[0], newPosition[1]};
+  const Vector2d newPosition = 2.0 * currentPosition - previousPosition +
+                               acceleration * timeStep * timeStep;
+
+  previousPosition = currentPosition;
+  currentPosition = newPosition;
 }

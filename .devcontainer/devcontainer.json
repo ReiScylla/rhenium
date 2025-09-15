@@ -13,6 +13,7 @@
       },
       "extensions": [
         "editorconfig.editorconfig",
+        "llvm-vs-code-extensions.lldb-dap",
         "ms-azuretools.vscode-docker",
         "ms-vscode.cmake-tools",
         "ms-vscode.cpptools",

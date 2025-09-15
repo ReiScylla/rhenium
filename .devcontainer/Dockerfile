@@ -7,13 +7,17 @@ RUN apt-get update -y && \
   clang \
   clangd \
   curl \
+  gfortran \
   git \
+  lldb-19 \
   mono-complete \
   ninja-build \
   pipx \
   tar \
   unzip \
   zip
+
+RUN ln /usr/bin/lldb-dap-19 /usr/bin/lldb-dap 
 
 # vcpkg
 USER vscode

@@ -9,10 +9,10 @@ PRIVATE
 
 PUBLIC
   FILE_SET HEADERS
-  BASE_DIRS ${PROJECT_SOURCE_DIR}/include
+  BASE_DIRS ${PROJECT_SOURCE_DIR}/src
   FILES
-    ${PROJECT_SOURCE_DIR}/include/rhenium/kinematics/integrate.h
-    ${PROJECT_SOURCE_DIR}/include/rhenium/kinematics/units.h
+    integrate.h
+    units.h
 
 )
 

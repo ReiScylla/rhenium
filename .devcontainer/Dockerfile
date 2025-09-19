@@ -4,7 +4,7 @@ FROM mcr.microsoft.com/vscode/devcontainers/base:${IMAGE_TAG}
 
 RUN apt-get update -y && \
   apt-get install -y \
-  clang \
+  clang-19 \
   clangd \
   curl \
   gfortran \

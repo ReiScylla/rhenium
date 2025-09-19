@@ -1,1 +1,1 @@
-add_subdirectory(rhenium/kinematics)
+add_subdirectory(rhenium)

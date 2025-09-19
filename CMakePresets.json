@@ -25,10 +25,11 @@
       "name": "clang",
       "hidden": true,
       "cacheVariables": {
-        "CMAKE_CXX_FLAGS": "-Werror -Wall -Wextra"
+        "CMAKE_CXX_FLAGS": "-Werror -Wall -Wextra",
+        "CMAKE_CXX_COMPILER": "/usr/bin/clang++-19"
       },
       "environment": {
-        "CMAKE_CXX_COMPILER": "/usr/bin/clang++-19"
+        "CXX": "/usr/bin/clang++-19"
       }
     },
     {

@@ -1,10 +1,8 @@
 #include <armadillo>
 #include <rhenium/kinematics/integrate.h>
 
-///
-/// \brief Integrate position over specified time, modifying in-place.
+/// @brief Integrate position over specified time, modifying in-place.
 /// Calculation use Verlet Integration and need the current and previous state.
-///
 void rhenium::kinematics::integrate(TrackedState& state, double timeStep) {
   // Calculations used found at
   // https://en.wikipedia.org/wiki/Verlet_integration.

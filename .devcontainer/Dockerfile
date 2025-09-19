@@ -9,6 +9,7 @@ RUN apt-get update -y && \
   curl \
   gfortran \
   git \
+  uuid-dev \
   lldb-19 \
   mono-complete \
   ninja-build \

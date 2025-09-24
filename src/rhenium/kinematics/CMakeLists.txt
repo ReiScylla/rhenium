@@ -1,4 +1,4 @@
-find_package(Armadillo CONFIG REQUIRED)
+find_package(Eigen3 CONFIG REQUIRED)
 
 add_library(rhenium-kinematics)
 add_library(rhenium::kinematics ALIAS rhenium-kinematics)
@@ -18,11 +18,10 @@ PUBLIC
 
 target_link_libraries(rhenium-kinematics
 PRIVATE
-  armadillo
+  Eigen3::Eigen
 )
 
 install(
 TARGETS
   rhenium-kinematics
   FILE_SET HEADERS)
-

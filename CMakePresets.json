@@ -12,7 +12,7 @@
       "description": "Default build using Ninja generator",
       "hidden": true,
       "generator": "Ninja",
-      "binaryDir": "${sourceDir}/build/${presetName}",
+      "binaryDir": "./build/${presetName}",
       "cacheVariables": {
         "CMAKE_CXX_STANDARD": "23",
         "CMAKE_INSTALL_PREFIX": "install"
@@ -26,10 +26,11 @@
       "hidden": true,
       "cacheVariables": {
         "CMAKE_CXX_FLAGS": "-Werror -Wall -Wextra",
-        "CMAKE_CXX_COMPILER": "/usr/bin/clang++-19"
+        "CMAKE_CXX_COMPILER": "/usr/bin/clang++",
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "TRUE"
       },
       "environment": {
-        "CXX": "/usr/bin/clang++-19"
+        "CXX": "/usr/bin/clang++"
       }
     },
     {

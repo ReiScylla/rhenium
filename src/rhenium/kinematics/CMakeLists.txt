@@ -1,4 +1,10 @@
-find_package(Eigen3 CONFIG REQUIRED)
+FetchContent_Declare(
+  eigen
+  GIT_REPOSITORY https://gitlab.com/libeigen/eigen.git
+  GIT_TAG 3.4.1
+)
+
+FetchContent_MakeAvailable(eigen)
 
 add_library(rhenium-kinematics)
 add_library(rhenium::kinematics ALIAS rhenium-kinematics)

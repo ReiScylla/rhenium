@@ -1,4 +1,10 @@
-find_package(stduuid CONFIG REQUIRED)
+FetchContent_Declare(
+  stduuid
+  GIT_REPOSITORY https://github.com/mariusbancila/stduuid.git
+  GIT_TAG v1.2.3
+)
+
+FetchContent_MakeAvailable(stduuid)
 
 add_library(rhenium INTERFACE)
 

@@ -15,17 +15,18 @@ RUN apk update && \
     mono \
     ninja-build \
     ninja-is-really-ninja \
+    ossp-uuid-dev \
     pkgconf \
     unzip \
     zip
 
-RUN ln /usr/bin/clang-21 /usr/bin/clang
-RUN ln /usr/bin/clang++-21 /usr/bin/clang++
+# RUN ln /usr/bin/clang-21 /usr/bin/clang
+# RUN ln /usr/bin/clang++-21 /usr/bin/clang++
 
-WORKDIR /root
+# WORKDIR /root
 
-RUN git clone --branch 2025.09.17 https://github.com/microsoft/vcpkg.git && \
-    cd vcpkg && \
-    ./bootstrap-vcpkg.sh
-
+# RUN git clone --branch 2025.09.17 https://github.com/microsoft/vcpkg.git && \
+#     cd vcpkg && \
+#     ./bootstrap-vcpkg.sh
+#
 WORKDIR /workspace

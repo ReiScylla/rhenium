@@ -15,9 +15,9 @@ RUN apk update && \
     mono \
     ninja-build \
     ninja-is-really-ninja \
-    ossp-uuid-dev \
     pkgconf \
     unzip \
+    util-linux-dev \
     zip
 
 # RUN ln /usr/bin/clang-21 /usr/bin/clang

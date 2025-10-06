@@ -1,7 +1,7 @@
 #pragma once
 
 #define UUID_SYSTEM_GENERATOR 1
-#include <stduuid/uuid.h>
+#include <uuid.h>
 
 #include <array>
 #include <span>

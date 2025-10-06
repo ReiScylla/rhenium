@@ -3,8 +3,9 @@ FetchContent_Declare(
   GIT_REPOSITORY https://github.com/mariusbancila/stduuid.git
   GIT_TAG v1.2.3
 )
-
 FetchContent_MakeAvailable(stduuid)
+
+find_library(UUID_LIBRARY uuid)
 
 add_library(rhenium INTERFACE)
 
@@ -22,6 +23,7 @@ PUBLIC
 target_link_libraries(rhenium
   INTERFACE
     stduuid
+    ${UUID_LIBRARY}
 )
 
 add_subdirectory(kinematics)
